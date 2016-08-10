@@ -4,11 +4,18 @@ Q: How "Probably answers" are managed?
 A: Probable answers are working like this.
 
 Suppose you have a whole set of entities E.
+
 Suppose the question splits it into two subsets: E0 + E1 = E, where E0 corresponds to answer “no” and E1 to “yes”.
+
 Suppose your answer is not precise (you’re not sure or don’t know), so its value is in the range 0 < A < 1.
 
 Then we give weights to entities in these two subsets.
-Entities in E1 are given weight A, while entities in E0 have weight (1 - A); or more correctly we use normalized weights, so E1 entities have weight A/max(A, 1 - A), while E0 entities have weight (1 - A)/max(A, 1 - A). In other words one subset of entities gets weight 1 and other min(A, 1 - A)/max(A, 1 - A)
+
+Entities in E1 are given weight A, while entities in E0 have weight (1 - A); or 
+more correctly we use normalized weights, so E1 entities have weight A/max(A, 1 - A), 
+while E0 entities have weight (1 - A)/max(A, 1 - A). 
+
+In other words one subset of entities gets weight 1 and other min(A, 1 - A)/max(A, 1 - A)
 
 This means that we don’t throw away entities but give them weights, and use these weights to order results.
 
