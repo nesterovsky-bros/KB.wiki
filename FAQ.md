@@ -1,5 +1,3 @@
-#FAQ
-
 Q: How "Probably answers" are managed?
    It appears you perform multiplication between "probability answers" value.
 
