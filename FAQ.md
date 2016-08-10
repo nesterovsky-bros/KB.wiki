@@ -1,7 +1,7 @@
-Q: How "Probably answers" are managed?
+**Q:** How "Probably answers" are managed?
    It appears you perform multiplication between "probability answers" value.
 
-A: Probable answers are working like this.
+**A:** Probable answers are working like this.
 
 Suppose you have a whole set of entities E.
 
