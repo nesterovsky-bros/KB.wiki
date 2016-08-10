@@ -3,11 +3,9 @@
 
 **A:** Probable answers are working like this.
 
-Suppose you have a whole set of entities E.
-
-Suppose the question splits it into two subsets: E0 + E1 = E, where E0 corresponds to answer “no” and E1 to “yes”.
-
-Suppose your answer is not precise (you’re not sure or don’t know), so its value is in the range 0 < A < 1.
+-Suppose you have a whole set of entities E.
+-Suppose the question splits it into two subsets: E0 + E1 = E, where E0 corresponds to answer “no” and E1 to “yes”.
+-Suppose your answer is not precise (you’re not sure or don’t know), so its value is in the range 0 < A < 1.
 
 Then we give weights to entities in these two subsets.
 
